@@ -1,0 +1,29 @@
+{
+ "quando": "2026-12-06T15:34",
+ "lojas": {
+  "Savegnago": {
+   "ok": false,
+   "motivo": "erro inesperado (HTTPError)"
+  },
+  "Atacadão": {
+   "ok": false,
+   "motivo": "erro inesperado (HTTPError)"
+  },
+  "Mialich": {
+   "ok": false,
+   "motivo": "validade não encontrada no jornal (OCR)"
+  },
+  "Paulistão Atacadista": {
+   "ok": false,
+   "motivo": "encarte vencido em 04/12"
+  },
+  "Assaí": {
+   "ok": false,
+   "motivo": "encarte não encontrado na página da loja (ofertasJson ausente)"
+  },
+  "Mercado Livre": {
+   "ok": false,
+   "motivo": "sem token da API (segredo MERCADOLIVRE_TOKEN não configurado)"
+  }
+ }
+}

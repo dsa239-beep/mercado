@@ -1,0 +1,19 @@
+[
+  {"id": "papel-toalha", "nome": "Papel toalha", "un": "rolo", "busca": "papel toalha", "inclui": ["toalha", "papel"], "exclui": [], "pdf": ["toalha", "bianco"]},
+  {"id": "detergente", "nome": "Detergente Ypê 500ml", "un": "un", "busca": "detergente ype neutro 500ml", "inclui": ["detergente", "ype"], "exclui": ["coco"], "pdf": ["detergente", "ype"]},
+  {"id": "amaciante", "nome": "Amaciante Ypê 7L", "un": "L", "busca": "amaciante ype", "inclui": ["amaciante", "ype"], "exclui": ["concentrado", "aconchego"], "pdf": ["amaciante", "ype"]},
+  {"id": "azeite", "nome": "Azeite O-live 450ml", "un": "un", "busca": "azeite o-live", "inclui": ["azeite", "live"], "exclui": [], "pdf": ["azeite", "live"]},
+  {"id": "trident", "nome": "Trident 8g", "un": "un", "busca": "trident menta", "inclui": ["trident"], "exclui": ["pacote"], "pdf": ["trident"]},
+  {"id": "leite-po", "nome": "Leite em pó Italac 400g", "un": "un", "busca": "leite em po italac 400g", "inclui": ["leite", "po", "italac"], "exclui": ["zero", "lactose", "condensado", "longa vida", "uht", "liquido"], "pdf": ["leite", "italac"]},
+  {"id": "sal", "nome": "Sal Cisne 1kg", "un": "kg", "busca": "sal cisne refinado 1kg", "inclui": ["sal", "cisne"], "exclui": [], "pdf": ["sal", "cisne"]},
+  {"id": "acucar", "nome": "Açúcar União 1kg", "un": "kg", "busca": "acucar uniao refinado 1kg", "inclui": ["acucar", "uniao"], "exclui": [], "pdf": ["acucar", "uniao"]},
+  {"id": "tixan", "nome": "Sabão em pó Tixan Ypê", "un": "kg", "busca": "tixan ype", "inclui": ["tixan"], "exclui": ["liquido", "lava roupas"], "pdf": ["tixan"]},
+  {"id": "esponja-azul", "nome": "Esponja multiuso azul", "un": "un", "busca": "esponja azul nao risca", "inclui": ["esponja", "azul"], "exclui": ["amarela"], "pdf": ["esponja", "azul"]},
+  {"id": "esponja-amarela", "nome": "Esponja multiuso amarela", "un": "un", "busca": "esponja multiuso amarela", "inclui": ["esponja", "multiuso"], "exclui": ["azul", "nao risca"], "pdf": ["esponja", "multiuso"]},
+  {"id": "agua-coco", "nome": "Água de coco 1L", "un": "L", "busca": "agua de coco 1l", "inclui": ["agua", "coco"], "exclui": ["pote", "verde"], "pdf": ["agua", "coco"]},
+  {"id": "arroz", "nome": "Arroz branco 5kg", "un": "kg", "busca": "arroz branco 5kg", "inclui": ["arroz", "5kg"], "exclui": ["integral", "parboilizado"], "pdf": ["arroz", "camil"]},
+  {"id": "saco-50", "nome": "Saco de lixo preto 50L", "un": "un", "busca": "saco de lixo preto 50l", "inclui": ["saco", "lixo", "50l"], "exclui": [], "pdf": ["saco", "lixo", "50l"]},
+  {"id": "saco-15", "nome": "Saco de lixo preto 15L", "un": "un", "busca": "saco de lixo preto 15l", "inclui": ["saco", "lixo", "15l"], "exclui": [], "pdf": ["saco", "lixo", "15l"]},
+  {"id": "feijao", "nome": "Feijão carioca 1kg", "un": "kg", "busca": "feijao carioca 1kg", "inclui": ["feijao", "carioca"], "exclui": [], "pdf": ["feijao", "carioca"]},
+  {"id": "papel-hig", "nome": "Papel higiênico folha dupla", "un": "rolo", "busca": "papel higienico folha dupla", "inclui": ["papel", "higienico"], "exclui": ["molhado", "lenco"], "pdf": ["papel", "higienico"]}
+]

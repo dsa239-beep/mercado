@@ -197,10 +197,12 @@ const SEED_VISUAL = ESTADO(
     const html = fs.readFileSync(HTML, 'utf8');
     for (const trecho of ['window.claude', 'btnLerIA', 'Ler com IA', 'conectar()', 'ligarIA']) assert.ok(!html.includes(trecho), 'ainda existe: ' + trecho);
   });
-  await teste('app: sem coleta configurada, o botão de coleta fica oculto e o aviso aparece', async () => {
+  await teste('app: botão de coleta aparece só quando COLETA_URL está configurado', async () => {
+    const configurado = /const COLETA_URL='[^']+'/.test(fs.readFileSync(HTML, 'utf8'));
     const page = await abrir(fileUrl('#lista'));
-    const r = await page.evaluate(() => ({ btn: document.querySelector('#btnAtColeta').classList.contains('hide'), aviso: !document.querySelector('#atSemUrl').hidden }));
-    assert.ok(r.btn); assert.ok(r.aviso);
+    const r = await page.evaluate(() => ({ oculto: document.querySelector('#btnAtColeta').classList.contains('hide'), aviso: document.querySelector('#atSemUrl').hidden }));
+    assert.strictEqual(r.oculto, !configurado);
+    assert.strictEqual(r.aviso, configurado);
   });
   await teste('coleta publicada: lê precos.json, aplica encarte válido, ignora encarte vencido e mostra falha da loja', async () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'mercado-site-'));

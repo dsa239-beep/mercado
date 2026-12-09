@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-06T20:07",
+ "quando": "2026-12-09T05:00",
  "lojas": {
   "Savegnago": {
    "ok": false,
@@ -15,7 +15,7 @@
   },
   "Paulistão Atacadista": {
    "ok": false,
-   "motivo": "encarte vencido em 04/12"
+   "motivo": "validade não encontrada no PDF"
   },
   "Assaí": {
    "ok": false,

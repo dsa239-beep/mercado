@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-23T00:43",
+ "quando": "2026-12-26T00:32",
  "lojas": {
   "Savegnago": {
    "ok": false,
@@ -11,7 +11,7 @@
   },
   "Mialich": {
    "ok": false,
-   "motivo": "nenhuma capa de jornal dos últimos 3 dias"
+   "motivo": "erro inesperado (ConnectionError)"
   },
   "Paulistão Atacadista": {
    "ok": false,

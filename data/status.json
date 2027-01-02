@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-30T01:33",
+ "quando": "2027-01-02T01:35",
  "lojas": {
   "Savegnago": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "Assaí": {
    "ok": false,
-   "motivo": "encarte não encontrado na página da loja (ofertasJson ausente)"
+   "motivo": "erro inesperado (HTTPError)"
   },
   "Mercado Livre": {
    "ok": false,
